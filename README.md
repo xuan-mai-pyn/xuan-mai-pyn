@@ -29,12 +29,6 @@ Information Technology student at Ho Chi Minh City University of Transport.
 - [ITSgrXM](https://github.com/xuan-mai-pyn/ITSgrXM) – A traffic incident detection simulation using the California algorithm.
 - [Network Programming](https://github.com/xuan-mai-pyn/Network-Programming-TCP-Client-Server-TLS) – A TCP Client-Server application using TLS 1.3.
 
-### GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=xuan-mai-pyn&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xuan-mai-pyn&layout=compact&theme=default&hide_border=true)
-
 ---
 
 Thanks for visiting my GitHub profile!
