@@ -1,124 +1,136 @@
-# Xin chào, mình là Trần Xuân Mai 👋
+# Hi, I'm Tran Xuan Mai 👋
 
-**Sinh viên Công nghệ Thông tin | Định hướng phát triển phần mềm**
+**Information Technology Student | Aspiring Software Developer**
 
-Mình hiện là sinh viên năm ba ngành Công nghệ Thông tin tại Trường Đại học Giao thông Vận tải TP. Hồ Chí Minh (UTH), Việt Nam.
+I'm a third-year Information Technology student at Ho Chi Minh City University of Transport (UTH), Vietnam.
 
-Mình quan tâm đến lĩnh vực phát triển phần mềm, lập trình và xây dựng các ứng dụng thực tiễn. Mình thích khám phá những công nghệ mới, thực hiện các dự án học tập và cá nhân, đồng thời không ngừng cải thiện kỹ năng chuyên môn.
-
----
-
-### 👩‍💻 Giới thiệu bản thân
-
-- 🎓 Sinh viên năm ba ngành Công nghệ Thông tin tại Trường Đại học Giao thông Vận tải TP. Hồ Chí Minh.
-- 💻 Quan tâm đến phát triển phần mềm và lập trình ứng dụng.
-- 🌱 Không ngừng học hỏi và cải thiện các kỹ năng chuyên môn.
-- 🔧 Tích lũy kinh nghiệm thực tế thông qua các dự án học tập và cá nhân.
-- 🤝 Mong muốn hợp tác và học hỏi từ những lập trình viên khác.
-- 📍 Thành phố Hồ Chí Minh, Việt Nam.
+I'm interested in software development, programming, and building practical applications. I enjoy exploring new technologies, working on academic and personal projects, and continuously improving my technical skills.
 
 ---
 
-### 🛠️ Công nghệ và công cụ
+### 👩‍💻 About Me
 
-**Ngôn ngữ lập trình**
-
-- Python
-- JavaScript
-
-**Phát triển Frontend**
-
-- HTML5
-- CSS3
-- React
-- Vite
-- Tailwind CSS
-
-**Phát triển Backend**
-
-- Django
-- FastAPI
-- Spring Boot
-
-**Cơ sở dữ liệu**
-
-- PostgreSQL
-- MySQL
-- SQLite
-
-**Công cụ phát triển và DevOps**
-
-- Git
-- GitHub
-- Docker
-- Postman
-- Maven
-- Visual Studio Code
+- 🎓 Third-year Information Technology student at Ho Chi Minh City University of Transport.
+- 💻 Interested in software development and application programming.
+- 🌱 Continuously learning and improving my technical skills.
+- 🔧 Gaining practical experience through academic and personal projects.
+- 🤝 Interested in collaboration and learning from other developers.
+- 📍 Ho Chi Minh City, Vietnam.
 
 ---
 
-### 📂 Các dự án nổi bật
+### 🛠️ Technologies & Tools
 
-#### 1. MyLife
+**Programming Languages**
 
-Một ứng dụng web quản lý thông tin cá nhân, được thiết kế nhằm hỗ trợ tổ chức các khía cạnh khác nhau trong cuộc sống hằng ngày, bao gồm quản lý tài chính, hoạt động học tập và năng suất cá nhân.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-**Công nghệ:** HTML, CSS, JavaScript.
+**Frontend Development**
 
-#### 2. DailyVocab
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-Một ứng dụng web học từ vựng được xây dựng nhằm hỗ trợ luyện tập từ vựng tiếng Anh và giúp người học cải thiện khả năng ngôn ngữ.
+**Backend Development**
 
-**Công nghệ:** Python, Django, PostgreSQL.
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 
-#### 3. ITS-WrongLaneDetection
+**Databases**
 
-Một hệ thống giám sát giao thông tập trung vào việc phát hiện các phương tiện di chuyển sai làn đường.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
-**Công nghệ:** Python, FastAPI, OpenCV, YOLO, SQLite.
+**Development Tools & DevOps**
 
-#### 4. ITSgrXM
-
-Một dự án mô phỏng phát hiện sự cố giao thông dựa trên thuật toán California.
-
-#### 5. Network Programming – TCP Client-Server TLS
-
-Một dự án lập trình mạng triển khai mô hình giao tiếp TCP Client-Server kết hợp TLS 1.3 nhằm hỗ trợ truyền tải dữ liệu an toàn.
-
-#### 6. EmailClient
-
-Một dự án ứng dụng gửi email trên máy tính với ba ứng dụng độc lập được phát triển bằng Python, Java và C#. Các ứng dụng hỗ trợ gửi email thông qua máy chủ SMTP, xác thực SMTP, mã hóa SSL/TLS, nội dung email HTML, tệp đính kèm và kiểm tra kết nối SMTP.
-
-**Công nghệ:** Python (Tkinter), Java (Swing), C# (Windows Forms), SMTP, SSL/TLS, Maven.
-
----
-
-### 📚 Những nội dung đang học
-
-- Cải thiện kiến thức nền tảng về lập trình và kỹ năng giải quyết vấn đề.
-- Phát triển các ứng dụng web Full-stack.
-- Tìm hiểu sâu hơn về phát triển Backend và quản lý cơ sở dữ liệu.
-- Thực hành quy trình phát triển phần mềm và quản lý phiên bản mã nguồn.
-- Xây dựng các ứng dụng thực tiễn thông qua dự án cá nhân và dự án nhóm.
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 ---
 
-### 🎯 Mục tiêu
+### 📂 Featured Projects
 
-- Xây dựng những dự án phần mềm có tính ứng dụng và ý nghĩa thực tiễn.
-- Củng cố kỹ năng lập trình và phát triển phần mềm.
-- Tích lũy thêm kinh nghiệm trong lĩnh vực phát triển Full-stack.
-- Cải thiện kỹ năng làm việc nhóm và các phương pháp kỹ thuật phần mềm.
-- Không ngừng khám phá và học hỏi những công nghệ mới.
+#### 1. [MyLife](https://github.com/xuan-mai-pyn/MyLife)
+
+A personal information management web application designed to organize different aspects of daily life, including finance, student activities, and productivity.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+**Repository:** [github.com/xuan-mai-pyn/MyLife](https://github.com/xuan-mai-pyn/MyLife)
+
+#### 2. [DailyVocab](https://github.com/xuan-mai-pyn/DailyVocab)
+
+A vocabulary learning web application designed to support English vocabulary practice and help learners improve their language skills.
+
+**Technologies:** Python, Django, PostgreSQL.
+
+**Repository:** [github.com/xuan-mai-pyn/DailyVocab](https://github.com/xuan-mai-pyn/DailyVocab)
+
+#### 3. [ITS-WrongLaneDetection](https://github.com/xuan-mai-pyn/ITS-WrongLaneDetection)
+
+A traffic monitoring system focused on detecting vehicles driving in the wrong lanes.
+
+**Technologies:** Python, FastAPI, OpenCV, YOLO, SQLite.
+
+**Repository:** [github.com/xuan-mai-pyn/ITS-WrongLaneDetection](https://github.com/xuan-mai-pyn/ITS-WrongLaneDetection)
+
+#### 4. [ITSgrXM](https://github.com/xuan-mai-pyn/ITSgrXM)
+
+A traffic incident detection simulation project based on the California algorithm.
+
+**Repository:** [github.com/xuan-mai-pyn/ITSgrXM](https://github.com/xuan-mai-pyn/ITSgrXM)
+
+#### 5. [Network Programming – TCP Client-Server TLS](https://github.com/xuan-mai-pyn/Network-Programming-TCP-Client-Server-TLS)
+
+A network programming project implementing TCP Client-Server communication with TLS 1.3 to support secure data transmission.
+
+**Repository:** [github.com/xuan-mai-pyn/Network-Programming-TCP-Client-Server-TLS](https://github.com/xuan-mai-pyn/Network-Programming-TCP-Client-Server-TLS)
+
+#### 6. [EmailClient](https://github.com/ElearningUTH/EmailClient)
+
+A multi-language desktop email client project featuring three standalone applications developed with Python, Java, and C#. The applications support sending emails through SMTP servers, SMTP authentication, SSL/TLS encryption, HTML email content, file attachments, and SMTP connection testing.
+
+**Technologies:** Python (Tkinter), Java (Swing), C# (Windows Forms), SMTP, SSL/TLS, Maven.
+
+**Repository:** [github.com/ElearningUTH/EmailClient](https://github.com/ElearningUTH/EmailClient)
 
 ---
 
-### 🌐 Kết nối với mình
+### 📚 Currently Learning
 
-[GitHub – xuan-mai-pyn](https://github.com/xuan-mai-pyn)
+- Improving programming fundamentals and problem-solving skills.
+- Developing full-stack web applications.
+- Exploring backend development and database management.
+- Practicing software development workflows and version control.
+- Building practical applications through individual and team projects.
 
 ---
 
-Cảm ơn bạn đã ghé thăm GitHub Profile của mình! 👋
+### 🎯 Goals
 
-Hãy thoải mái khám phá các repository của mình nhé.
+- Build practical and meaningful software projects.
+- Strengthen programming and software development skills.
+- Gain more experience in full-stack development.
+- Improve teamwork and software engineering practices.
+- Continuously explore new technologies.
+
+---
+
+### 🌐 Connect with Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-xuan--mai--pyn-181717?style=flat&logo=github&logoColor=white)](https://github.com/xuan-mai-pyn)
+
+---
+
+Thanks for visiting my GitHub profile! 👋
+
+Feel free to explore my repositories.
